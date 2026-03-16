@@ -144,7 +144,7 @@ pip install -r requirements.txt
 git add .
 git commit -m "Complete Datacom AI Accelerator job simulation"
 git branch -M main
-git remote add origin <your-repo-url>
+git remote add origin https://github.com/rusafidt/Datacom-AI-Accelerator-Job-Simulation
 git push -u origin main
 ```
 
