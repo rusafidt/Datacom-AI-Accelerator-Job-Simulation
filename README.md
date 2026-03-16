@@ -138,15 +138,6 @@ pip install -r requirements.txt
 - Task 2 test suite passes
 - Task 3 PowerPoint is generated and verified as a 3-slide presentation
 
-## GitHub Push
-
-```powershell
-git add .
-git commit -m "Complete Datacom AI Accelerator job simulation"
-git branch -M main
-git remote add origin https://github.com/rusafidt/Datacom-AI-Accelerator-Job-Simulation
-git push -u origin main
-```
 
 ## License
 
